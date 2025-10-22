@@ -14,6 +14,7 @@ FROM (
     t1.customer_name,
     t1.product_id,
     t2.product_name,
+    t2.product_category,
     t1.price AS actual_price,
     t1.discount_percentage,
     t1.rating AS rating_transaksi,
